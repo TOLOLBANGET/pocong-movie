@@ -1,0 +1,295 @@
+[
+  {
+    "name": "Alqanime",
+    "internalName": "Alqanime",
+    "version": 7,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "authors": [
+      "Zivalez"
+    ],
+    "description": "Nonton Anime Sub Indo",
+    "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "apiVersion": 1,
+    "fileSize": 29299,
+    "fileHash": "sha256-975bf282741e41340d748e0f58315a122080d8c9fb4300eea89e7d80f6b554a8",
+    "url": "https://cloudstream.zvlz.my.id/builds/Alqanime.cs3"
+  },
+  {
+    "name": "Anichin",
+    "internalName": "Anichin",
+    "version": 6,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton Donghua Sub Indo",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anichin.moe&sz=%size%",
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "apiVersion": 1,
+    "fileSize": 30181,
+    "fileHash": "sha256-491ef64ecb53af4371082cd6145d5face22279fc4d95d008a2a2b1138531091c",
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anichin.cs3"
+  },
+  {
+    "name": "Animexin",
+    "internalName": "Animexin",
+    "version": 31,
+    "status": 1,
+    "language": "en",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "Cartoon"
+    ],
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Nonton Donghua Sub Indo",
+    "iconUrl": "https://a.favicon.im/animexin.dev?larger=true",
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "apiVersion": 1,
+    "fileSize": 251255,
+    "fileHash": "sha256-268dbb015188c529ccaf7cdf47ba5a0fb8716974130bd074fc06f141e65626a2",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3"
+  },
+  {
+    "name": "Donghuastream",
+    "internalName": "Donghuastream",
+    "version": 25,
+    "status": 1,
+    "language": "zh",
+    "tvTypes": [
+      "Anime"
+    ],
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Nonton Donghua",
+    "iconUrl": "https://raw.githubusercontent.com/Kohi-den/extensions-source/927f9c68fd64ce52f6212ae633d0f0585eca3545/src/en/donghuastream/res/mipmap-xxxhdpi/ic_launcher.png",
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "apiVersion": 1,
+    "fileSize": 196989,
+    "fileHash": "sha256-101d0e43bc833351038285f9ef5968b5487bab8ca4817ee7cd6b733b18b28e78",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Donghuastream.cs3"
+  },
+  {
+    "name": "FilmKita",
+    "internalName": "Filmkita",
+    "version": 1,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "authors": [
+      "Asm0d3usX"
+    ],
+    "description": "Nonton Film Sub Indo",
+    "iconUrl": "https://i.ibb.co.com/Jjzsxm9F/cropped-lk21-1.png",
+    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
+    "apiVersion": 1,
+    "fileSize": 24041,
+    "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Filmkita.cs3"
+  },
+  {
+    "name": "IndoMax",
+    "internalName": "Indomax",
+    "version": 1,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "authors": [
+      "Asm0d3usX"
+    ],
+    "description": "Drama Semi",
+    "iconUrl": "https://i.ibb.co.com/6cCQ1h87/indomax.jpg",
+    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
+    "apiVersion": 1,
+    "fileSize": 20883,
+    "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Indomax.cs3"
+  },
+  {
+    "name": "IPTV",
+    "internalName": "IPTV",
+    "version": 3,
+    "status": 3,
+    "tvTypes": [
+      "Live"
+    ],
+    "authors": [
+      "Zivalez"
+    ],
+    "description": "Pemutar IPTV umum, daftar putar diatur sendiri",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "apiVersion": 1,
+    "fileSize": 20999,
+    "fileHash": "sha256-cbc3debd5a14b1892147367d679b0624723d768eb6ed1a1e2cecf989423b3ef5",
+    "url": "https://cloudstream.zvlz.my.id/builds/IPTV.cs3"
+  },
+  {
+    "name": "JavHey",
+    "internalName": "JavHeyProvider",
+    "version": 1,
+    "status": 3,
+    "authors": [
+      "Ans Rizal"
+    ],
+    "description": "JAV Sub Indo",
+    "repositoryUrl": "https://github.com/ansrizal/anime",
+    "apiVersion": 1,
+    "fileSize": 21603,
+    "fileHash": "sha256-cf4484b0c0f36b14f50834b9bb24f01e36ba52af6fb150189b51b75e19289a4e",
+    "url": "https://raw.githubusercontent.com/ansrizal/anime/builds/JavHeyProvider.cs3"
+  },
+  {
+    "name": "LayarAsia",
+    "internalName": "LayarAsia",
+    "version": 3,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "description": "Streaming Drama Asia, Movie, dan Tv Series",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://server-1.layar.asia&sz=%size%",
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "apiVersion": 1,
+    "fileSize": 40397,
+    "fileHash": "sha256-4b0714463ead0bbb2f8a5b6384faa01893320bf511cd9224dff26f855dd7e61b",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/LayarAsia.cs3"
+  },
+  {
+    "name": "LayarKaca",
+    "internalName": "LayarKaca",
+    "version": 32,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "Movie"
+    ],
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton Movie Sub Indo",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=lk21official.cc&sz=%size%",
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "apiVersion": 1,
+    "fileSize": 37628,
+    "fileHash": "sha256-cf39a0ce0884111f9a29e84ab6bdbfbc478181bb9013c69e9f25556f3a56ae35",
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/LayarKaca.cs3"
+  },
+  {
+    "name": "MovieBox",
+    "internalName": "MovieBox",
+    "version": 5,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "authors": [
+      "ExtremeBoy"
+    ],
+    "description": "Nonton Movie dan Series",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://themoviebox.org&sz=%size%",
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "apiVersion": 1,
+    "fileSize": 39615,
+    "fileHash": "sha256-ec550df106377823ef3a35a44a1b2cdd827e3b881b9c795ffe44904b9b5bfe15",
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/MovieBox.cs3"
+  },
+  {
+    "name": "Samehadaku",
+    "internalName": "Samehadaku",
+    "version": 29,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton Anime Sub Indo",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v2.samehadaku.how&sz=%size%",
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "apiVersion": 1,
+    "fileSize": 22248,
+    "fileHash": "sha256-33e86918786443f72923d122db601b47de87c5caa1f0634d736c672b8efe816e",
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Samehadaku.cs3"
+  },
+  {
+    "name": "StreamPlay",
+    "internalName": "StreamPlay",
+    "version": 771,
+    "status": 1,
+    "language": "en",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Anime",
+      "Movie",
+      "Cartoon",
+      "AnimeMovie"
+    ],
+    "authors": [
+      "Phisher98",
+      "Hexated"
+    ],
+    "description": "#1 Ekstensi Terbaik Berbasis MultiAPI",
+    "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "apiVersion": 1,
+    "fileSize": 2498514,
+    "fileHash": "sha256-1d9c31290ec116bb7c2f9bad2c09147757fdbab46b6284ed9982d64516b188fb",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3"
+  },
+  {
+    "name": "YouTube",
+    "internalName": "YoutubeProvider",
+    "version": 1,
+    "status": 1,
+    "tvTypes": [
+      "Other",
+      "Live",
+      "TvSeries"
+    ],
+    "authors": [
+      "KaifTaufiq"
+    ],
+    "description": "Nonton YouTube di CloudStream",
+    "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/3840px-YouTube_full-color_icon_%282017%29.svg.png",
+    "repositoryUrl": "https://github.com/recloudstream/extensions",
+    "apiVersion": 1,
+    "fileSize": 13152,
+    "fileHash": "sha256-a246eb1584cec9e69ba8c50136b9e8dc11a2fc0ab225710c31ad66c2ec4f4efe",
+    "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/YoutubeProvider.cs3"
+  }
+]
