@@ -1,0 +1,89 @@
+{
+  "_keterangan": "Daftar kurasi POCONG MOVIE. Repo ini tidak menyimpan file .cs3 sama sekali: tiap entri menunjuk plugins.json milik penyedia aslinya, dan tools/sync_plugin_json.py menyalin metadata (termasuk authors dan repositoryUrl sebagai kredit) dari sana ke Plugin.json. Untuk menambah ekstensi, tambah satu blok di daftar ini. Untuk membuang, hapus bloknya.",
+  "plugins": [
+    {
+      "name": "Alqanime",
+      "matchInternalName": "Alqanime",
+      "description": "Nonton Anime Sub Indo",
+      "upstreamPlugins": "https://cloudstream.zvlz.my.id/builds/plugins.json"
+    },
+    {
+      "name": "Anichin",
+      "matchInternalName": "Anichin",
+      "description": "Nonton Donghua Sub Indo",
+      "upstreamPlugins": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json"
+    },
+    {
+      "name": "Animexin",
+      "matchInternalName": "Animexin",
+      "description": "Nonton Donghua Sub Indo",
+      "upstreamPlugins": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json"
+    },
+    {
+      "name": "Donghuastream",
+      "matchInternalName": "Donghuastream",
+      "description": "Nonton Donghua",
+      "upstreamPlugins": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json"
+    },
+    {
+      "name": "FilmKita",
+      "matchInternalName": "Filmkita",
+      "description": "Nonton Film Sub Indo",
+      "upstreamPlugins": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/plugins.json"
+    },
+    {
+      "name": "IndoMax",
+      "matchInternalName": "Indomax",
+      "description": "Drama Semi",
+      "upstreamPlugins": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/plugins.json"
+    },
+    {
+      "name": "IPTV",
+      "matchInternalName": "IPTV",
+      "description": "Pemutar IPTV umum, daftar putar diatur sendiri",
+      "upstreamPlugins": "https://cloudstream.zvlz.my.id/builds/plugins.json"
+    },
+    {
+      "name": "JavHey",
+      "matchInternalName": "JavHeyProvider",
+      "description": "JAV Sub Indo",
+      "upstreamPlugins": "https://raw.githubusercontent.com/ansrizal/anime/builds/plugins.json"
+    },
+    {
+      "name": "LayarAsia",
+      "matchInternalName": "LayarAsia",
+      "description": "Streaming Drama Asia, Movie, dan Tv Series",
+      "upstreamPlugins": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
+    },
+    {
+      "name": "LayarKaca",
+      "matchInternalName": "LayarKaca",
+      "description": "Nonton Movie Sub Indo",
+      "upstreamPlugins": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json"
+    },
+    {
+      "name": "MovieBox",
+      "matchInternalName": "MovieBox",
+      "description": "Nonton Movie dan Series",
+      "upstreamPlugins": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
+    },
+    {
+      "name": "Samehadaku",
+      "matchInternalName": "Samehadaku",
+      "description": "Nonton Anime Sub Indo",
+      "upstreamPlugins": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json"
+    },
+    {
+      "name": "StreamPlay",
+      "matchInternalName": "StreamPlay",
+      "description": "#1 Ekstensi Terbaik Berbasis MultiAPI",
+      "upstreamPlugins": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json"
+    },
+    {
+      "name": "YouTube",
+      "matchInternalName": "YoutubeProvider",
+      "description": "Nonton YouTube di CloudStream",
+      "upstreamPlugins": "https://raw.githubusercontent.com/recloudstream/extensions/builds/plugins.json"
+    }
+  ]
+}
