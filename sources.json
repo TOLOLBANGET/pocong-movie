@@ -2,18 +2,6 @@
   "_keterangan": "Daftar kurasi POCONG MOVIE. Repo ini tidak menyimpan file .cs3 sama sekali: tiap entri menunjuk plugins.json milik penyedia aslinya, dan tools/sync_plugin_json.py menyalin metadata (termasuk authors dan repositoryUrl sebagai kredit) dari sana ke Plugin.json. Untuk menambah ekstensi, tambah satu blok di daftar ini. Untuk membuang, hapus bloknya.",
   "plugins": [
     {
-      "name": "Anichin",
-      "matchInternalName": "Anichin",
-      "description": "",
-      "upstreamPlugins": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
-    },
-    {
-      "name": "Animexin",
-      "matchInternalName": "AnimexinProvider",
-      "description": "",
-      "upstreamPlugins": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/plugins.json"
-    },
-    {
       "name": "Donghub",
       "matchInternalName": "Donghub",
       "description": "",

@@ -1,46 +1,5 @@
 [
   {
-    "name": "Anichin",
-    "internalName": "Anichin",
-    "version": 3,
-    "status": 1,
-    "language": "id",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie"
-    ],
-    "authors": [
-      "ExtremeBoy"
-    ],
-    "description": "Sumber: ExtremeBoyGG/nonton-indo",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://anichin.moe&sz=%size%",
-    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
-    "apiVersion": 1,
-    "fileSize": 39884,
-    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Anichin.cs3"
-  },
-  {
-    "name": "Animexin",
-    "internalName": "AnimexinProvider",
-    "version": 3,
-    "status": 1,
-    "language": "id",
-    "tvTypes": [
-      "AnimeMovie",
-      "Anime",
-      "Cartoon"
-    ],
-    "authors": [
-      "Miku"
-    ],
-    "description": "Animexin — Streaming Donghua Subtitle Indonesia · Sumber: HatsuneMikuUwU/AnimeX",
-    "iconUrl": "https://animexin.dev/wp-content/uploads/2020/06/animexinv1.png",
-    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
-    "apiVersion": 1,
-    "fileSize": 17093,
-    "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/AnimexinProvider.cs3"
-  },
-  {
     "name": "Donghub",
     "internalName": "Donghub",
     "version": 4,
