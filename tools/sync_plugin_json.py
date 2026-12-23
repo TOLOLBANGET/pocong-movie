@@ -49,10 +49,12 @@ KEY_ORDER = [
     "repositoryUrl",
     "apiVersion",
     "fileSize",
-    "fileHash",
     "url",
 ]
 
+# fileHash sengaja tidak disalin: upstream yang cepat update (mis.
+# StreamPlay) membuat hash basi di antara jadwal sync dan CloudStream
+# menolak unduhan karena digest tidak cocok.
 # Field yang disalin apa adanya dari upstream. name dan description
 # boleh dioverride di sources.json; authors dan repositoryUrl selalu
 # dari upstream, itu kreditnya.
@@ -67,7 +69,6 @@ UPSTREAM_FIELDS = [
     "repositoryUrl",
     "apiVersion",
     "fileSize",
-    "fileHash",
     "url",
 ]
 
