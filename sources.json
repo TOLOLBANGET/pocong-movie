@@ -8,6 +8,12 @@
       "upstreamPlugins": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
     },
     {
+      "name": "M3U Player",
+      "matchInternalName": "M3UPlayer",
+      "description": "",
+      "upstreamPlugins": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/plugins.json"
+    },
+    {
       "name": "MovieBox",
       "matchInternalName": "MovieBox",
       "description": "Film dan serial MovieBox ID dengan label Indonesia, server kencang",

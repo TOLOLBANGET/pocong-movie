@@ -20,6 +20,26 @@
     "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Donghub.cs3"
   },
   {
+    "name": "M3U Player",
+    "internalName": "M3UPlayer",
+    "version": 35,
+    "status": 1,
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "authors": [
+      "AllForU"
+    ],
+    "description": "M3U Player - Play your own M3U/M3U8 IPTV playlists (add URLs in plugin settings) · Sumber: RVRBEAST76/allforu-repo",
+    "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/m3uplayer.png",
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "apiVersion": 1,
+    "fileSize": 71394,
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/M3UPlayer-v35.cs3"
+  },
+  {
     "name": "MovieBox",
     "internalName": "MovieBox",
     "version": 75,
