@@ -18,7 +18,6 @@
     "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
     "apiVersion": 1,
     "fileSize": 29299,
-    "fileHash": "sha256-975bf282741e41340d748e0f58315a122080d8c9fb4300eea89e7d80f6b554a8",
     "url": "https://cloudstream.zvlz.my.id/builds/Alqanime.cs3"
   },
   {
@@ -40,7 +39,6 @@
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "apiVersion": 1,
     "fileSize": 251255,
-    "fileHash": "sha256-268dbb015188c529ccaf7cdf47ba5a0fb8716974130bd074fc06f141e65626a2",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3"
   },
   {
@@ -79,7 +77,6 @@
     "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
     "apiVersion": 1,
     "fileSize": 20999,
-    "fileHash": "sha256-cbc3debd5a14b1892147367d679b0624723d768eb6ed1a1e2cecf989423b3ef5",
     "url": "https://cloudstream.zvlz.my.id/builds/IPTV.cs3"
   },
   {
@@ -101,7 +98,6 @@
     "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
     "apiVersion": 1,
     "fileSize": 39615,
-    "fileHash": "sha256-ec550df106377823ef3a35a44a1b2cdd827e3b881b9c795ffe44904b9b5bfe15",
     "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/MovieBox.cs3"
   },
   {
@@ -123,7 +119,6 @@
     "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
     "apiVersion": 1,
     "fileSize": 22248,
-    "fileHash": "sha256-33e86918786443f72923d122db601b47de87c5caa1f0634d736c672b8efe816e",
     "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Samehadaku.cs3"
   },
   {
@@ -149,7 +144,6 @@
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "apiVersion": 1,
     "fileSize": 2500733,
-    "fileHash": "sha256-0039117c98c8a3650900d921b85b92cc35089e518028aadff9cdb3a73f177e18",
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3"
   }
 ]
