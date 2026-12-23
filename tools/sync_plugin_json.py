@@ -55,9 +55,9 @@ KEY_ORDER = [
 # fileHash sengaja tidak disalin: upstream yang cepat update (mis.
 # StreamPlay) membuat hash basi di antara jadwal sync dan CloudStream
 # menolak unduhan karena digest tidak cocok.
-# Field yang disalin apa adanya dari upstream. name dan description
-# boleh dioverride di sources.json; authors dan repositoryUrl selalu
-# dari upstream, itu kreditnya.
+# Field yang disalin apa adanya dari upstream. name boleh dioverride
+# di sources.json; description, authors, dan repositoryUrl selalu dari
+# upstream, itu kreditnya. Deskripsi ditempeli label sumber otomatis.
 UPSTREAM_FIELDS = [
     "internalName",
     "version",
@@ -139,12 +139,17 @@ def build() -> list[dict]:
             )
             raise SystemExit(1)
 
-        entry = {"name": name, "description": item.get("description", "")}
+        entry = {"name": name}
         for field in UPSTREAM_FIELDS:
             if field in match:
                 entry[field] = match[field]
-        if not entry["description"]:
-            entry["description"] = match.get("description", "")
+        description = match.get("description") or item.get("description", "")
+        repo_label = str(entry.get("repositoryUrl", "")).removeprefix(
+            "https://github.com/"
+        )
+        if repo_label:
+            description = f"{description} · Sumber: {repo_label}".strip(" ·")
+        entry["description"] = description
         entries.append(reorder(entry))
         print(
             f"{name}: v{entry.get('version')} status {entry.get('status')} "
