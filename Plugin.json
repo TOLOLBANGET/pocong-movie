@@ -82,23 +82,22 @@
   {
     "name": "MovieBox",
     "internalName": "MovieBox",
-    "version": 5,
-    "status": 1,
+    "version": 75,
+    "status": 3,
     "language": "id",
     "tvTypes": [
-      "Anime",
       "Movie",
       "TvSeries"
     ],
     "authors": [
-      "ExtremeBoy"
+      "Tasirin"
     ],
-    "description": "Nonton Movie dan Series",
+    "description": "Film dan serial MovieBox ID dengan label Indonesia, server kencang",
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://themoviebox.org&sz=%size%",
-    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
+    "repositoryUrl": "https://github.com/tasirin1/moviebox-tasirin",
     "apiVersion": 1,
-    "fileSize": 39615,
-    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/MovieBox.cs3"
+    "fileSize": 72397,
+    "url": "https://raw.githubusercontent.com/tasirin1/moviebox-tasirin/builds/MovieBox.cs3"
   },
   {
     "name": "Samehadaku",

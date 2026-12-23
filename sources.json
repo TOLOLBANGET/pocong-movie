@@ -28,8 +28,8 @@
     {
       "name": "MovieBox",
       "matchInternalName": "MovieBox",
-      "description": "Nonton Movie dan Series",
-      "upstreamPlugins": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
+      "description": "Film dan serial MovieBox ID dengan label Indonesia, server kencang",
+      "upstreamPlugins": "https://raw.githubusercontent.com/tasirin1/moviebox-tasirin/builds/plugins.json"
     },
     {
       "name": "Samehadaku",
