@@ -8,6 +8,12 @@
       "upstreamPlugins": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
     },
     {
+      "name": "IPTV",
+      "matchInternalName": "IPTV",
+      "description": "",
+      "upstreamPlugins": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/plugins.json"
+    },
+    {
       "name": "MovieBox",
       "matchInternalName": "MovieBox",
       "description": "Film dan serial MovieBox ID dengan label Indonesia, server kencang",

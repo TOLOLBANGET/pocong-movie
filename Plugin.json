@@ -20,6 +20,25 @@
     "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Donghub.cs3"
   },
   {
+    "name": "IPTV",
+    "internalName": "IPTV",
+    "version": 1,
+    "status": 1,
+    "tvTypes": [
+      "Live"
+    ],
+    "authors": [
+      "anhdaden",
+      "dogior"
+    ],
+    "description": "General IPTV player. Add a list in the settings and you'll see it in the plugins list in the home · Sumber: doGior/doGiorsHadEnough",
+    "iconUrl": "https://www.shutterstock.com/image-vector/iptv-vector-line-icon-ip-260nw-1841427610.jpg",
+    "repositoryUrl": "https://github.com/doGior/doGiorsHadEnough",
+    "apiVersion": 1,
+    "fileSize": 40065,
+    "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/IPTV.cs3"
+  },
+  {
     "name": "MovieBox",
     "internalName": "MovieBox",
     "version": 75,
