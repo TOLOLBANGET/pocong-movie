@@ -2,28 +2,22 @@
   "_keterangan": "Daftar kurasi POCONG MOVIE. Repo ini tidak menyimpan file .cs3 sama sekali: tiap entri menunjuk plugins.json milik penyedia aslinya, dan tools/sync_plugin_json.py menyalin metadata (termasuk authors dan repositoryUrl sebagai kredit) dari sana ke Plugin.json. Untuk menambah ekstensi, tambah satu blok di daftar ini. Untuk membuang, hapus bloknya.",
   "plugins": [
     {
-      "name": "Alqanime",
-      "matchInternalName": "Alqanime",
-      "description": "Nonton Anime Sub Indo",
-      "upstreamPlugins": "https://cloudstream.zvlz.my.id/builds/plugins.json"
+      "name": "Anichin",
+      "matchInternalName": "Anichin",
+      "description": "",
+      "upstreamPlugins": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
     },
     {
       "name": "Animexin",
-      "matchInternalName": "Animexin",
-      "description": "Nonton Donghua Sub Indo",
-      "upstreamPlugins": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json"
+      "matchInternalName": "AnimexinProvider",
+      "description": "",
+      "upstreamPlugins": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/plugins.json"
     },
     {
-      "name": "IndoMax",
-      "matchInternalName": "Indomax",
-      "description": "Drama Semi",
-      "upstreamPlugins": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/plugins.json"
-    },
-    {
-      "name": "IPTV",
-      "matchInternalName": "IPTV",
-      "description": "Pemutar IPTV umum, daftar putar diatur sendiri",
-      "upstreamPlugins": "https://cloudstream.zvlz.my.id/builds/plugins.json"
+      "name": "Donghub",
+      "matchInternalName": "Donghub",
+      "description": "",
+      "upstreamPlugins": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json"
     },
     {
       "name": "MovieBox",

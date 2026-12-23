@@ -1,83 +1,64 @@
 [
   {
-    "name": "Alqanime",
-    "internalName": "Alqanime",
-    "version": 7,
+    "name": "Anichin",
+    "internalName": "Anichin",
+    "version": 3,
     "status": 1,
     "language": "id",
     "tvTypes": [
-      "AnimeMovie",
-      "OVA",
-      "Anime"
+      "Anime",
+      "AnimeMovie"
     ],
     "authors": [
-      "Zivalez"
+      "ExtremeBoy"
     ],
-    "description": "Nonton & Download Anime Subtitle Indonesia · Sumber: Zivalez/zvlzPlay",
-    "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
-    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "description": "Sumber: ExtremeBoyGG/nonton-indo",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://anichin.moe&sz=%size%",
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
     "apiVersion": 1,
-    "fileSize": 29299,
-    "url": "https://cloudstream.zvlz.my.id/builds/Alqanime.cs3"
+    "fileSize": 39884,
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Anichin.cs3"
   },
   {
     "name": "Animexin",
-    "internalName": "Animexin",
-    "version": 31,
+    "internalName": "AnimexinProvider",
+    "version": 3,
     "status": 1,
-    "language": "en",
+    "language": "id",
     "tvTypes": [
       "AnimeMovie",
       "Anime",
       "Cartoon"
     ],
     "authors": [
-      "Phisher98"
+      "Miku"
     ],
-    "description": "Anime and Movies · Sumber: phisher98/cloudstream-extensions-phisher",
-    "iconUrl": "https://a.favicon.im/animexin.dev?larger=true",
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "description": "Animexin — Streaming Donghua Subtitle Indonesia · Sumber: HatsuneMikuUwU/AnimeX",
+    "iconUrl": "https://animexin.dev/wp-content/uploads/2020/06/animexinv1.png",
+    "repositoryUrl": "https://github.com/HatsuneMikuUwU/AnimeX",
     "apiVersion": 1,
-    "fileSize": 251255,
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animexin.cs3"
+    "fileSize": 17093,
+    "url": "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/builds/AnimexinProvider.cs3"
   },
   {
-    "name": "IndoMax",
-    "internalName": "Indomax",
-    "version": 1,
+    "name": "Donghub",
+    "internalName": "Donghub",
+    "version": 4,
     "status": 1,
     "language": "id",
     "tvTypes": [
-      "Movie",
-      "TvSeries"
+      "Anime",
+      "AnimeMovie"
     ],
     "authors": [
-      "Asm0d3usX"
+      "ExtremeBoy"
     ],
-    "description": "📺 Streaming Movie and TV Series · Sumber: Asm0d3usX/CloudX",
-    "iconUrl": "https://i.ibb.co.com/6cCQ1h87/indomax.jpg",
-    "repositoryUrl": "https://github.com/Asm0d3usX/CloudX",
+    "description": "Sumber: ExtremeBoyGG/nonton-indo",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://donghive.vip&sz=%size%",
+    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
     "apiVersion": 1,
-    "fileSize": 20883,
-    "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Indomax.cs3"
-  },
-  {
-    "name": "IPTV",
-    "internalName": "IPTV",
-    "version": 3,
-    "status": 3,
-    "tvTypes": [
-      "Live"
-    ],
-    "authors": [
-      "Zivalez"
-    ],
-    "description": "Tonton saluran TV Indonesia via IPTV · Sumber: Zivalez/zvlzPlay",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
-    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
-    "apiVersion": 1,
-    "fileSize": 20999,
-    "url": "https://cloudstream.zvlz.my.id/builds/IPTV.cs3"
+    "fileSize": 25108,
+    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Donghub.cs3"
   },
   {
     "name": "MovieBox",
