@@ -1,7 +1,7 @@
 {
   "name": "POCONG MOVIE",
   "description": "Kurasi ekstensi CloudStream pilihan, file langsung dari penyedia aslinya",
-  "iconUrl": "https://raw.githubusercontent.com/TOLOLBANGET/pocong-movie/main/file_0000000001cc9211a47cfd94c05b0cc6.png",
+  "iconUrl": "https://raw.githubusercontent.com/TOLOLBANGET/pocong-movie/main/poster.jpg",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/TOLOLBANGET/pocong-movie/main/Plugin.json"
