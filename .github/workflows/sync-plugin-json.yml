@@ -8,7 +8,7 @@ on:
       - "tools/sync_plugin_json.py"
       - ".github/workflows/sync-plugin-json.yml"
   schedule:
-    - cron: "17 3 * * *" # Senin 03.17 UTC
+    - cron: "27 18 * * *" # tiap hari 01.27 WIB
   workflow_dispatch:
 
 permissions:
