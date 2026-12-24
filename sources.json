@@ -14,10 +14,22 @@
       "upstreamPlugins": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/plugins.json"
     },
     {
+      "name": "Minioppai",
+      "matchInternalName": "Minioppai",
+      "description": "",
+      "upstreamPlugins": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json"
+    },
+    {
       "name": "MovieBox",
       "matchInternalName": "MovieBox",
       "description": "Film dan serial MovieBox ID dengan label Indonesia, server kencang",
       "upstreamPlugins": "https://raw.githubusercontent.com/tasirin1/moviebox-tasirin/builds/plugins.json"
+    },
+    {
+      "name": "Nekopoi",
+      "matchInternalName": "Nekopoi",
+      "description": "",
+      "upstreamPlugins": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json"
     },
     {
       "name": "Samehadaku",

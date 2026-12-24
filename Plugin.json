@@ -39,9 +39,28 @@
     "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/IPTV.cs3"
   },
   {
+    "name": "Minioppai",
+    "internalName": "Minioppai",
+    "version": 18,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming video anime dewasa subtitle Indonesia dari Minioppai. · Sumber: TeKuma25/IndoStream",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=minioppai.org&sz=%size%",
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "apiVersion": 1,
+    "fileSize": 35745,
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Minioppai.cs3"
+  },
+  {
     "name": "MovieBox",
     "internalName": "MovieBox",
-    "version": 75,
+    "version": 77,
     "status": 3,
     "language": "id",
     "tvTypes": [
@@ -55,8 +74,28 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://themoviebox.org&sz=%size%",
     "repositoryUrl": "https://github.com/tasirin1/moviebox-tasirin",
     "apiVersion": 1,
-    "fileSize": 72397,
+    "fileSize": 72630,
     "url": "https://raw.githubusercontent.com/tasirin1/moviebox-tasirin/builds/MovieBox.cs3"
+  },
+  {
+    "name": "Nekopoi",
+    "internalName": "Nekopoi",
+    "version": 16,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "NSFW",
+      "Anime"
+    ],
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming video dan animasi dewasa sub Indo terlengkap dari Nekopoi. · Sumber: TeKuma25/IndoStream",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nekopoi.care&sz=%size%",
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "apiVersion": 1,
+    "fileSize": 52998,
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Nekopoi.cs3"
   },
   {
     "name": "Samehadaku",
