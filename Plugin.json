@@ -78,6 +78,25 @@
     "url": "https://raw.githubusercontent.com/phisher98/CXXX/builds/JAVHd.cs3"
   },
   {
+    "name": "Minioppai",
+    "internalName": "Minioppai",
+    "version": 18,
+    "status": 1,
+    "language": "id",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming video anime dewasa subtitle Indonesia dari Minioppai. · Sumber: TeKuma25/IndoStream",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=minioppai.org&sz=%size%",
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "apiVersion": 1,
+    "fileSize": 35745,
+    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Minioppai.cs3"
+  },
+  {
     "name": "MovieBox",
     "internalName": "MovieBox",
     "version": 77,
