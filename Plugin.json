@@ -1,5 +1,24 @@
 [
   {
+    "name": "Cam4",
+    "internalName": "Cam4",
+    "version": 1,
+    "status": 1,
+    "language": "en",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "authors": [
+      "Owen Cz"
+    ],
+    "description": "Watch & Chat with Sexy Webcam Girls Fucking, Fingering and Squirting Live on Cam - Chat with 750+ Hot Women Who Are Broadcasting & Wanking Now - Waiting for you. · Sumber: phisher98/CXXX",
+    "iconUrl": "https://cam4-static-test.xcdnpro.com/web/v2/app/phoenix/assets/static/media/favicon-512.d64f9b4e.png",
+    "repositoryUrl": "https://github.com/phisher98/CXXX",
+    "apiVersion": 1,
+    "fileSize": 10096,
+    "url": "https://raw.githubusercontent.com/phisher98/CXXX/builds/Cam4.cs3"
+  },
+  {
     "name": "Donghub",
     "internalName": "Donghub",
     "version": 4,
@@ -18,25 +37,6 @@
     "apiVersion": 1,
     "fileSize": 25108,
     "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Donghub.cs3"
-  },
-  {
-    "name": "Hanime",
-    "internalName": "Hanime",
-    "version": 4,
-    "status": 1,
-    "language": "en",
-    "tvTypes": [
-      "NSFW"
-    ],
-    "authors": [
-      "ExtremeBoy"
-    ],
-    "description": "Sumber: ExtremeBoyGG/nonton-indo",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://hanime.tv&sz=%size%",
-    "repositoryUrl": "https://github.com/ExtremeBoyGG/nonton-indo",
-    "apiVersion": 1,
-    "fileSize": 26902,
-    "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Hanime.cs3"
   },
   {
     "name": "IPTV",
@@ -58,23 +58,24 @@
     "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/IPTV.cs3"
   },
   {
-    "name": "Minioppai",
-    "internalName": "Minioppai",
-    "version": 18,
+    "name": "JAVHd",
+    "internalName": "JAVHd",
+    "version": 9,
     "status": 1,
-    "language": "id",
+    "language": "en",
     "tvTypes": [
       "NSFW"
     ],
     "authors": [
-      "TeKuma25"
+      "luck731",
+      "megix"
     ],
-    "description": "Nonton streaming video anime dewasa subtitle Indonesia dari Minioppai. · Sumber: TeKuma25/IndoStream",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=minioppai.org&sz=%size%",
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "description": "The Best Free JAV online, Free Download and Watching jav porn videos. Tons of hot jav censored,Japanese tube,Japanese sex online. Update everyday, javhd.today are waiting for you. Enjoy! · Sumber: phisher98/CXXX",
+    "iconUrl": "https://javhd.today/logo/javhd1.png",
+    "repositoryUrl": "https://github.com/phisher98/CXXX",
     "apiVersion": 1,
-    "fileSize": 35745,
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Minioppai.cs3"
+    "fileSize": 22794,
+    "url": "https://raw.githubusercontent.com/phisher98/CXXX/builds/JAVHd.cs3"
   },
   {
     "name": "MovieBox",
