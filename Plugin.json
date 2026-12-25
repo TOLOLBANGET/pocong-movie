@@ -140,7 +140,7 @@
   {
     "name": "StreamPlay",
     "internalName": "StreamPlay",
-    "version": 774,
+    "version": 777,
     "status": 1,
     "language": "en",
     "tvTypes": [
@@ -159,7 +159,7 @@
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "apiVersion": 1,
-    "fileSize": 2575266,
+    "fileSize": 2577008,
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3"
   }
 ]
