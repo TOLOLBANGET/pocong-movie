@@ -140,7 +140,7 @@
   {
     "name": "StreamPlay",
     "internalName": "StreamPlay",
-    "version": 778,
+    "version": 779,
     "status": 1,
     "language": "en",
     "tvTypes": [
@@ -156,10 +156,10 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI · Sumber: phisher98/cloudstream-extensions-phisher",
-    "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "apiVersion": 1,
-    "fileSize": 2588485,
+    "fileSize": 2592645,
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3"
   }
 ]
